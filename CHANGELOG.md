@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [3.6.4] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [3.6.3] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -207,7 +211,8 @@ First public release.
 
 - Vigieau integration for Gladys (vigilance sécheresse)
 
-[Unreleased]: https://github.com/prohand/gladys-vigieau/compare/v3.6.3...HEAD
+[Unreleased]: https://github.com/prohand/gladys-vigieau/compare/v3.6.4...HEAD
+[3.6.4]: https://github.com/prohand/gladys-vigieau/compare/v3.6.3...v3.6.4
 [3.6.3]: https://github.com/prohand/gladys-vigieau/compare/v3.6.2...v3.6.3
 [3.6.2]: https://github.com/prohand/gladys-vigieau/compare/v3.6.1...v3.6.2
 [3.6.1]: https://github.com/prohand/gladys-vigieau/compare/v3.6.0...v3.6.1
